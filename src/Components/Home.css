@@ -1,0 +1,143 @@
+
+.home-page {
+    font-family: Arial, sans-serif;
+}
+.hero {
+    height: 500px;
+    background-image: linear-gradient(
+        rgba(214, 160, 193, 0.4),
+        rgba(0,0,0,0.4)
+    ),
+    url("https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1400");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 50px;
+    color: white;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero-content h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero-content h2 {
+    color: #ffc078;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.hero-content button {
+    background-color: #c47b32;
+    color: white;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+.introduction {
+    background-color: #fff8ef;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.introduction h1 {
+    color: #4b2418;
+    margin-bottom: 25px;
+}
+
+.introduction p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.9;
+    color: #555;
+    font-size: 17px;
+}
+
+
+.special {
+    background-color: #f5e4d2;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.special h1 {
+    color: #4b2418;
+    margin-bottom: 40px;
+}
+
+.special-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.special-card {
+    background-color: white;
+    width: 280px;
+    padding: 30px 20px;
+    border-radius: 10px;
+}
+
+.special-card h2 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.special-card h3 {
+    color: #4b2418;
+    margin-bottom: 12px;
+}
+
+.special-card p {
+    color: #555;
+}
+
+
+.welcome {
+    text-align: center;
+    background-color: #4b2418;
+    color: white;
+    padding: 60px 20px;
+}
+
+.welcome h1 {
+    margin-bottom: 20px;
+    font-size: 32px;
+}
+
+.welcome p {
+    line-height: 1.7;
+}
+
+
+@media (max-width: 600px) {
+    .hero {
+        height: 400px;
+        padding: 25px;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .special-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+

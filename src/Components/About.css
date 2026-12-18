@@ -1,0 +1,146 @@
+
+.about-page {
+    font-family: Arial, sans-serif;
+    background-color: #fff8ef;
+}
+
+.about-banner {
+    background-color: #4b2418;
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.about-banner h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.about-section {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 70px 8%;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h4 {
+    color: #c47b32;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+}
+
+.about-text h1 {
+    color: #4b2418;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.mission-section {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 50px 20px;
+    background-color: #f5e4d2;
+}
+
+.mission-card {
+    background-color: white;
+    padding: 35px;
+    width: 400px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.mission-card h2 {
+    color: #4b2418;
+    margin-bottom: 15px;
+}
+
+.mission-card p {
+    color: #555;
+    line-height: 1.8;
+}
+
+
+.choose-section {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.choose-section h1 {
+    color: #4b2418;
+    margin-bottom: 40px;
+}
+
+.choose-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.choose-card {
+    background-color: white;
+    width: 280px;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #ddd;
+}
+
+.choose-card h2 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.choose-card h3 {
+    color: #4b2418;
+    margin-bottom: 12px;
+}
+
+.choose-card p {
+    color: #555;
+    line-height: 1.6;
+}
+@media (max-width: 768px) {
+
+    .about-section {
+        flex-direction: column;
+        padding: 35px 20px;
+    }
+
+    .about-image img {
+        height: 280px;
+    }
+
+    .mission-section {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .mission-card {
+        width: 100%;
+    }
+
+}

@@ -1,0 +1,32 @@
+.category-menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.category-menu ul {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+.category-menu ul li a {
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    color: black;
+}
+
+.category-menu ul li a:hover {
+    color: orange;
+}
+
+.category-menu .outlet-content {
+    width: 100%;
+    text-align: center;
+}
+
